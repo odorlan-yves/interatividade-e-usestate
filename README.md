@@ -1,1 +1,3 @@
-# interatividade-e-usestate
+# Parte 4 – Reflexão
+
+Não devemos modificar o estado diretamente porque o React depende da identificação de novas referências para perceber mudanças e atualizar a interface. Ao usar métodos como `carrinho.push(item)`, alteramos o mesmo array, o que pode impedir que o React reconheça corretamente a atualização e provocar comportamentos inesperados. O spread operator (`[...carrinho, item]`) cria um novo array com os itens anteriores e o novo item, preservando a imutabilidade. Assim, o React identifica a mudança, renderiza novamente o componente quando necessário e mantém o estado previsível.
